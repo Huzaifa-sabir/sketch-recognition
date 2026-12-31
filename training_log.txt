@@ -1,0 +1,76 @@
+=== Loading Quick, Draw! Dataset ===
+Downloading first 25,000 apple sketches (~20 MB) ...
+Loaded apple     : 25,000 samples
+Downloading first 25,000 cat sketches (~20 MB) ...
+Loaded cat       : 25,000 samples
+Downloading first 25,000 house sketches (~20 MB) ...
+Loaded house     : 25,000 samples
+Downloading first 25,000 tree sketches (~20 MB) ...
+Loaded tree      : 25,000 samples
+Downloading first 25,000 car sketches (~20 MB) ...
+Loaded car       : 25,000 samples
+Downloading first 25,000 fish sketches (~20 MB) ...
+Loaded fish      : 25,000 samples
+Downloading first 25,000 star sketches (~20 MB) ...
+Loaded star      : 25,000 samples
+Downloading first 25,000 clock sketches (~20 MB) ...
+Loaded clock     : 25,000 samples
+Downloading first 25,000 umbrella sketches (~20 MB) ...
+Loaded umbrella  : 25,000 samples
+Downloading first 25,000 bicycle sketches (~20 MB) ...
+Loaded bicycle   : 25,000 samples
+Train: 180,000 | Validation: 20,000 | Test: 50,000
+
+=== Training ANN 784 -> 256 -> 128 -> 10 (Dropout 0.2, Adam lr=0.001) ===
+Epoch  1/20  loss 0.3229  acc 90.25%  val_loss 0.3313  val_acc 90.20%  lr 0.001
+Epoch  2/20  loss 0.2515  acc 92.32%  val_loss 0.2792  val_acc 91.75%  lr 0.001
+Epoch  3/20  loss 0.2208  acc 93.28%  val_loss 0.2708  val_acc 92.03%  lr 0.001
+Epoch  4/20  loss 0.1918  acc 94.17%  val_loss 0.2469  val_acc 92.68%  lr 0.001
+Epoch  5/20  loss 0.1807  acc 94.53%  val_loss 0.2386  val_acc 93.05%  lr 0.001
+Epoch  6/20  loss 0.1562  acc 95.45%  val_loss 0.2348  val_acc 93.18%  lr 0.001
+Epoch  7/20  loss 0.1454  acc 95.69%  val_loss 0.2311  val_acc 93.22%  lr 0.001
+Epoch  8/20  loss 0.1317  acc 96.08%  val_loss 0.2344  val_acc 93.36%  lr 0.001
+Epoch  9/20  loss 0.1228  acc 96.24%  val_loss 0.2325  val_acc 93.23%  lr 0.001
+  ReduceLROnPlateau: lr -> 0.0005
+Epoch 10/20  loss 0.1109  acc 96.73%  val_loss 0.2265  val_acc 93.65%  lr 0.0005
+Epoch 11/20  loss 0.1021  acc 96.89%  val_loss 0.2321  val_acc 93.47%  lr 0.0005
+Epoch 12/20  loss 0.0953  acc 97.17%  val_loss 0.2271  val_acc 93.64%  lr 0.0005
+  ReduceLROnPlateau: lr -> 0.00025
+Epoch 13/20  loss 0.0866  acc 97.37%  val_loss 0.2264  val_acc 93.77%  lr 0.00025
+Epoch 14/20  loss 0.0799  acc 97.69%  val_loss 0.2303  val_acc 93.70%  lr 0.00025
+Epoch 15/20  loss 0.0799  acc 97.73%  val_loss 0.2281  val_acc 93.73%  lr 0.00025
+  ReduceLROnPlateau: lr -> 0.000125
+Epoch 16/20  loss 0.0712  acc 97.93%  val_loss 0.2297  val_acc 93.80%  lr 0.000125
+Epoch 17/20  loss 0.0729  acc 97.88%  val_loss 0.2305  val_acc 93.80%  lr 0.000125
+  ReduceLROnPlateau: lr -> 6.25e-05
+Epoch 18/20  loss 0.0763  acc 97.69%  val_loss 0.2315  val_acc 93.86%  lr 6.25e-05
+Epoch 19/20  loss 0.0750  acc 97.83%  val_loss 0.2300  val_acc 93.84%  lr 6.25e-05
+  ReduceLROnPlateau: lr -> 3.125e-05
+Epoch 20/20  loss 0.0685  acc 98.03%  val_loss 0.2309  val_acc 93.78%  lr 3.125e-05
+
+=== Test Evaluation (50,000 unseen sketches) ===
+Test Loss: 0.2205
+Test Accuracy: 93.82% (Target > 90%: PASS)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       apple     0.9649    0.9608    0.9628      5000
+         cat     0.8752    0.8974    0.8861      5000
+       house     0.9645    0.9512    0.9578      5000
+        tree     0.9427    0.9244    0.9335      5000
+         car     0.9389    0.9312    0.9350      5000
+        fish     0.9191    0.9250    0.9220      5000
+        star     0.9272    0.9298    0.9285      5000
+       clock     0.9762    0.9606    0.9683      5000
+    umbrella     0.9398    0.9494    0.9446      5000
+     bicycle     0.9367    0.9524    0.9445      5000
+
+    accuracy                         0.9382     50000
+   macro avg     0.9385    0.9382    0.9383     50000
+weighted avg     0.9385    0.9382    0.9383     50000
+
+Saved evaluation chart -> evaluation_report.png
+Saved 20 sample sketches -> sample_sketches/
+Saved model weights -> model_weights.npz
+Saved metrics -> metrics.json

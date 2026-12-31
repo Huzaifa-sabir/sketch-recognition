@@ -1,0 +1,266 @@
+{
+  "classes": [
+    "apple",
+    "cat",
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "star",
+    "clock",
+    "umbrella",
+    "bicycle"
+  ],
+  "architecture": "Input(784) -> Dense(256, ReLU) -> Dropout(0.2) -> Dense(128, ReLU) -> Dropout(0.2) -> Dense(10, Softmax)",
+  "dataset": "Google Quick, Draw! (CC BY 4.0), 25,000 sketches/class, 10 classes",
+  "train_samples": 180000,
+  "validation_samples": 20000,
+  "test_samples": 50000,
+  "epochs_run": 20,
+  "test_loss": 0.2205,
+  "test_accuracy": 0.9382,
+  "per_class": {
+    "apple": {
+      "precision": 0.9649,
+      "recall": 0.9608,
+      "f1-score": 0.9628
+    },
+    "cat": {
+      "precision": 0.8752,
+      "recall": 0.8974,
+      "f1-score": 0.8861
+    },
+    "house": {
+      "precision": 0.9645,
+      "recall": 0.9512,
+      "f1-score": 0.9578
+    },
+    "tree": {
+      "precision": 0.9427,
+      "recall": 0.9244,
+      "f1-score": 0.9335
+    },
+    "car": {
+      "precision": 0.9389,
+      "recall": 0.9312,
+      "f1-score": 0.935
+    },
+    "fish": {
+      "precision": 0.9191,
+      "recall": 0.925,
+      "f1-score": 0.922
+    },
+    "star": {
+      "precision": 0.9272,
+      "recall": 0.9298,
+      "f1-score": 0.9285
+    },
+    "clock": {
+      "precision": 0.9762,
+      "recall": 0.9606,
+      "f1-score": 0.9683
+    },
+    "umbrella": {
+      "precision": 0.9398,
+      "recall": 0.9494,
+      "f1-score": 0.9446
+    },
+    "bicycle": {
+      "precision": 0.9367,
+      "recall": 0.9524,
+      "f1-score": 0.9445
+    }
+  },
+  "history": {
+    "accuracy": [
+      0.9024,
+      0.9232,
+      0.9328,
+      0.9417,
+      0.9453,
+      0.9545,
+      0.9568,
+      0.9608,
+      0.9624,
+      0.9673,
+      0.9688,
+      0.9717,
+      0.9737,
+      0.9769,
+      0.9773,
+      0.9793,
+      0.9788,
+      0.9768,
+      0.9783,
+      0.9803
+    ],
+    "val_accuracy": [
+      0.902,
+      0.9175,
+      0.9203,
+      0.9268,
+      0.9304,
+      0.9318,
+      0.9322,
+      0.9335,
+      0.9324,
+      0.9365,
+      0.9347,
+      0.9364,
+      0.9376,
+      0.9371,
+      0.9373,
+      0.9379,
+      0.9379,
+      0.9385,
+      0.9385,
+      0.9378
+    ],
+    "loss": [
+      0.3229,
+      0.2515,
+      0.2208,
+      0.1918,
+      0.1807,
+      0.1562,
+      0.1454,
+      0.1317,
+      0.1228,
+      0.1109,
+      0.1021,
+      0.0953,
+      0.0866,
+      0.0799,
+      0.0799,
+      0.0712,
+      0.0729,
+      0.0763,
+      0.075,
+      0.0685
+    ],
+    "val_loss": [
+      0.3313,
+      0.2792,
+      0.2708,
+      0.2469,
+      0.2386,
+      0.2348,
+      0.2311,
+      0.2344,
+      0.2325,
+      0.2265,
+      0.2321,
+      0.2271,
+      0.2264,
+      0.2303,
+      0.2281,
+      0.2297,
+      0.2305,
+      0.2315,
+      0.23,
+      0.2309
+    ]
+  },
+  "sample_sketches": [
+    {
+      "file": "apple_1.png",
+      "label": "apple",
+      "confidence": 1.0
+    },
+    {
+      "file": "apple_2.png",
+      "label": "apple",
+      "confidence": 1.0
+    },
+    {
+      "file": "cat_1.png",
+      "label": "cat",
+      "confidence": 1.0
+    },
+    {
+      "file": "cat_2.png",
+      "label": "cat",
+      "confidence": 1.0
+    },
+    {
+      "file": "house_1.png",
+      "label": "house",
+      "confidence": 1.0
+    },
+    {
+      "file": "house_2.png",
+      "label": "house",
+      "confidence": 1.0
+    },
+    {
+      "file": "tree_1.png",
+      "label": "tree",
+      "confidence": 1.0
+    },
+    {
+      "file": "tree_2.png",
+      "label": "tree",
+      "confidence": 1.0
+    },
+    {
+      "file": "car_1.png",
+      "label": "car",
+      "confidence": 1.0
+    },
+    {
+      "file": "car_2.png",
+      "label": "car",
+      "confidence": 1.0
+    },
+    {
+      "file": "fish_1.png",
+      "label": "fish",
+      "confidence": 1.0
+    },
+    {
+      "file": "fish_2.png",
+      "label": "fish",
+      "confidence": 1.0
+    },
+    {
+      "file": "star_1.png",
+      "label": "star",
+      "confidence": 1.0
+    },
+    {
+      "file": "star_2.png",
+      "label": "star",
+      "confidence": 1.0
+    },
+    {
+      "file": "clock_1.png",
+      "label": "clock",
+      "confidence": 1.0
+    },
+    {
+      "file": "clock_2.png",
+      "label": "clock",
+      "confidence": 1.0
+    },
+    {
+      "file": "umbrella_1.png",
+      "label": "umbrella",
+      "confidence": 1.0
+    },
+    {
+      "file": "umbrella_2.png",
+      "label": "umbrella",
+      "confidence": 1.0
+    },
+    {
+      "file": "bicycle_1.png",
+      "label": "bicycle",
+      "confidence": 1.0
+    },
+    {
+      "file": "bicycle_2.png",
+      "label": "bicycle",
+      "confidence": 1.0
+    }
+  ]
+}

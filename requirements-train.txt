@@ -1,0 +1,5 @@
+# Only needed to retrain (python train.py), not for Streamlit hosting
+numpy>=1.26
+Pillow>=10.0
+matplotlib>=3.8
+scikit-learn>=1.3
